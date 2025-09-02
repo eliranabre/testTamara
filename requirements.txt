@@ -1,0 +1,11 @@
+langchain
+langgraph
+openai
+langchain-openai
+langchain-community
+duckduckgo-search
+ipython
+python-dotenv
+pillow
+grandalf
+langchain-tavily
