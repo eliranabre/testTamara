@@ -1,11 +1,22 @@
-langchain
+# Core graph + LLM stack
 langgraph
-openai
+langchain
 langchain-openai
 langchain-community
-duckduckgo-search
-ipython
-python-dotenv
-pillow
-grandalf
+
+# Search integration (Tavily)
 langchain-tavily
+tavily-python
+
+# Azure TTS
+azure-cognitiveservices-speech
+
+# Retrieval helpers used by retrievers
+arxiv
+wikipedia
+
+# Media merge helper
+imageio-ffmpeg
+
+# Notebook niceties
+ipython
